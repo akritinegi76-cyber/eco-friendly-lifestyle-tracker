@@ -1,0 +1,1094 @@
+
+/* GENERAL STYLING */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f7f3;
+    color: #123407;
+    padding: 0 25px;
+}
+
+/* HEADER */
+.top-header {
+    background: #15590b;
+    color: rgb(255, 255, 255);
+    padding: 18px 30px;
+    border-radius: 0 0 15px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b8e6c8;
+}
+
+/* WELCOME SECTION */
+.welcome-section {
+    padding: 25px 10px;
+    text-align: center;
+}
+
+.welcome-section h1 {
+    color: #245b1a;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.welcome-section p {
+    color: #022513;
+}
+
+/* DASHBOARD GRID */
+.dashboard {
+    max-width: 1350px;
+    margin: 10px auto 30px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+
+/* ALL DASHBOARD CARDS */
+.dashboard-card,
+.stat-card {
+    background: white;
+    padding: 22px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgb(22, 61, 14);
+    border: 1px solid #e7eee8;
+    min-width: 0;
+}
+
+.dashboard-card h2,
+.stat-card h3 {
+    color: #0a2206;
+    margin-bottom: 18px;
+}
+
+/* STAT CARDS */
+.stat-card {
+    background: linear-gradient(135deg, #e1f3e6, #ffffff);
+}
+
+.stat-card h2 {
+    color: #143410;
+    font-size: 35px;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d5e2d8;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #278451;
+}
+
+/* BUTTONS */
+button {
+    background: #278451;
+    color: white;
+    border: none;
+    padding: 11px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #174d38;
+    transform: translateY(-2px);
+}
+
+/* CHART */
+#categoryChart {
+    width: 100% !important;
+    max-height: 280px;
+}
+
+/* ACTIVITY HISTORY */
+.activity-card {
+    background: #164a04;
+    border: 1px solid #e1ece3;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.activity-card h3 {
+    color: #162f0f;
+    margin-bottom: 8px;
+}
+
+.activity-card p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.delete-btn {
+    background: #0b7f77;
+    margin-top: 10px;
+}
+
+.delete-btn:hover {
+    background: #0d2a08;
+}
+
+/* GOALS */
+.goal-card {
+    background: #f3f9f4;
+    border: 1px solid #e0ece2;
+    padding: 14px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.goal-card h3 {
+    color: #246b45;
+    margin-bottom: 7px;
+}
+
+.goal-card p {
+    margin-bottom: 10px;
+    color: #718078;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #718078;
+}
+
+/* TABLET AND MOBILE */
+@media (max-width: 750px) {
+    body {
+        padding: 0 12px;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .tips-section {
+        grid-column: auto;
+    }
+
+    .top-header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .welcome-section h1 {
+        font-size: 22px;
+    }
+
+    .tip-card {
+        width: 100%;
+    }
+}
+/* Smooth dashboard animations */
+.dashboard-card,
+.stat-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dashboard-card:hover,
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgb(8, 55, 2);
+}
+
+/* Better spacing for headings */
+.dashboard-card h2 {
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e7f1e9;
+}
+
+/* Attractive welcome section */
+.welcome-section {
+    background: linear-gradient(135deg, #e2f3e7, #f7fbf7);
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+/* ===== PREMIUM ECOTRACK DESIGN ===== */
+
+/* Smooth page appearance */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(135deg, #f0f7f1, #e8f3eb);
+    color: #0a2407;
+}
+
+/* Modern header */
+.top-header {
+    background: linear-gradient(120deg, #144e0b, #1f5b10);
+    padding: 22px 35px;
+    box-shadow: 0 5px 18px rgba(18, 61, 43, 0.2);
+}
+
+/* Logo */
+.logo {
+    letter-spacing: 1px;
+    font-size: 28px;
+}
+
+/* Navigation effects */
+nav a {
+    padding: 9px 14px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: rgba(255,255,255,0.18);
+    color: white;
+}
+
+/* Welcome banner */
+.welcome-section {
+    padding: 35px 20px;
+    background: linear-gradient(120deg, #d9f1df, #f7fff8);
+    border: 1px solid #d2e9d8;
+    box-shadow: 0 5px 18px rgba(30, 90, 50, 0.06);
+}
+
+.welcome-section h1 {
+    font-size: 32px;
+    letter-spacing: -0.5px;
+}
+
+/* Beautiful dashboard cards */
+.dashboard-card,
+.stat-card {
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 6px 22px rgb(95, 170, 78);
+    transition: all 0.3s ease;
+}
+
+.dashboard-card:hover,
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgb(22, 90, 19);
+}
+
+/* Stat cards */
+.stat-card:nth-child(1) {
+    background: linear-gradient(135deg, #d9f4df, #ffffff);
+    border-left: 5px solid #14340b;
+    box-shadow: #08460a;
+}
+
+.stat-card:nth-child(2) {
+    background: linear-gradient(135deg, #dceefa, #ffffff);
+    border-left: 5px solid #193511;
+    box-shadow: #08460a;
+}
+
+.stat-card h2 {
+    font-size: 42px;
+    margin-top: 10px;
+}
+
+/* Card headings */
+.dashboard-card h2 {
+    font-size: 20px;
+    color: #205d3c;
+}
+
+/* Form fields */
+input, select {
+    background: #f8fbf8;
+    border: 1px solid #dce9df;
+    padding: 13px;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    background: white;
+    border-color: #278451;
+    box-shadow: 0 0 0 3px rgba(39,132,81,0.12);
+}
+
+/* Modern buttons */
+button {
+    background: linear-gradient(120deg, #278451, #155b39);
+    border-radius: 10px;
+    padding: 12px 18px;
+    box-shadow: 0 3px 8px rgba(39,132,81,0.15);
+}
+
+button:hover {
+    background: linear-gradient(120deg, #155b39, #10452d);
+}
+
+/* Activity history */
+.activity-card {
+    border-radius: 12px;
+    border-left: 4px solid #0a310b;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+/* Footer */
+footer {
+    background: #082304;
+    color: white;
+    border-radius: 15px 15px 0 0;
+    margin-top: 25px;
+}
+
+/* SIDEBAR DESIGN */
+body {
+    padding-left: 250px;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 225px;
+    height: 100vh;
+    background: linear-gradient(180deg, #123d2b, #26734d);
+    padding: 28px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 1000;
+}
+
+.sidebar-logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+
+.menu-title {
+    color: #b9d9c5;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.sidebar a {
+    color: white;
+    text-decoration: none;
+    padding: 13px;
+    border-radius: 9px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: rgba(255,255,255,0.18);
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    color: #d8f1df;
+    font-size: 13px;
+    padding: 12px;
+}
+
+@media (max-width: 750px) {
+    body {
+        padding: 0 10px;
+    }
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        border-radius: 0 0 14px 14px;
+    }
+
+    .sidebar-logo {
+        margin-bottom: 10px;
+    }
+
+    .sidebar-bottom {
+        margin-top: 5px;
+    }
+}
+
+/* DARK MODE BUTTON */
+.theme-toggle {
+    background: rgba(255,255,255,0.15);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.2);
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.theme-toggle:hover {
+    background: rgba(255,255,255,0.25);
+}
+
+/* DARK MODE COLORS */
+body.dark-mode {
+    background: #101b16;
+    color: #e7f0e9;
+}
+
+.dark-mode .welcome-section,
+.dark-mode .dashboard-card,
+.dark-mode .stat-card {
+    background: #1d3025;
+    color: #e7f0e9;
+    border: 1px solid #345340;
+}
+
+.dark-mode .welcome-section h1,
+.dark-mode .dashboard-card h2,
+.dark-mode .stat-card h2,
+.dark-mode .stat-card h3 {
+    color: #a9e6bb;
+}
+
+.dark-mode .goal-card,
+.dark-mode .tip-card,
+.dark-mode .activity-card {
+    background: #263d30;
+    color: #0e2e15;
+    border-color: #3b5945;
+}
+
+.dark-mode .goal-card h3,
+.dark-mode .activity-card h3 {
+    color: #a9e6bb;
+}
+
+.dark-mode input,
+.dark-mode select {
+    background: #263d30;
+    color: white;
+    border-color: #45634e;
+}
+
+.dark-mode footer {
+    background: #0b281a;
+}
+
+/* WEEKLY PROGRESS TRACKER */
+
+.weekly-section {
+    background: linear-gradient(135deg, #ffffff, #f0f8f2);
+}
+
+.weekly-subtitle {
+    color: #718078;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.weekly-chart-container {
+    position: relative;
+    width: 100%;
+    height: 260px;
+}
+
+.weekly-summary {
+    background: #e3f3e7;
+    padding: 16px;
+    margin-top: 18px;
+    border-radius: 12px;
+    color: #205d3c;
+}
+
+.weekly-summary h3 {
+    margin-bottom: 8px;
+}
+
+.weekly-summary p {
+    font-size: 15px;
+}
+
+#weeklyTotal {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* WEEKLY CHART IN DARK MODE */
+.dark-mode .weekly-section {
+    background: #1d3025;
+}
+
+.dark-mode .weekly-subtitle {
+    color: #c0d0c4;
+}
+
+.dark-mode .weekly-summary {
+    background: #184114;
+    color: #a9e6bb;
+}
+
+/* SOFT BLUE AND GREEN COLOR THEME */
+
+/* Main background */
+body {
+    background: linear-gradient(135deg, #f0f7fc, #edf6f1);
+}
+
+/* Welcome banner */
+.welcome-section {
+    background: linear-gradient(120deg, #e3f1fb, #e5f4e9);
+    border: 1px solid #d8e9f3;
+}
+
+/* Dashboard cards */
+.dashboard-card {
+    background: #ffffff;
+    border: 1px solid #e1edf3;
+}
+
+/* Stat cards */
+.stat-card:nth-child(1) {
+    background: linear-gradient(135deg, #e0f2e9, #ffffff);
+}
+
+.stat-card:nth-child(2) {
+    background: linear-gradient(135deg, #e0efff, #ffffff);
+}
+
+/* Form fields */
+input, select {
+    background: #f5faff;
+    border-color: #d7e6f2;
+}
+
+/* Activity history */
+.activity-card {
+    background: #f0f7fc;
+    border-color: #dceaf4;
+}
+
+/* Goal cards */
+.goal-card {
+    background: #eff6fc;
+    border-color: #dce9f4;
+}
+
+/* Weekly progress summary */
+.weekly-summary {
+    background: #e5f1fb;
+    color: #315c78;
+}
+
+/* Card headings */
+.dashboard-card h2 {
+    color: #28634b;
+}
+
+/* ===== MY GREEN PLANET ===== */
+
+.planet-section {
+    grid-column: 1 / -1;
+    overflow: hidden;
+    position: relative;
+    background: linear-gradient(135deg, #f0faef, #dff3df, #f8fff4);
+    border: 1px solid #cde8ce;
+    border-radius: 22px;
+    padding: 28px;
+}
+
+.planet-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.planet-label {
+    color: #08460a;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.planet-heading h2 {
+    color: #063f06;
+    margin: 8px 0;
+    font-size: 25px;
+}
+
+.planet-heading p {
+    color: #0c3a06;
+}
+
+.planet-badge {
+    background: #d1eed2;
+    color: #287344;
+    padding: 9px 16px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.planet-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+    padding: 30px 10px;
+    flex-wrap: wrap;
+}
+
+.planet-orbit {
+    width: 190px;
+    height: 190px;
+    border: 2px dashed #9bcda1;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: planetOrbit 18s linear infinite;
+}
+
+.planet {
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #d7f5bd, #73bd75, #347e4c);
+    box-shadow: 0 12px 30px rgba(45, 120, 65, 0.25),
+                inset -12px -12px 25px rgba(20, 75, 40, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: planetFloat 3s ease-in-out infinite;
+}
+
+.planet-emoji {
+    font-size: 85px;
+    filter: drop-shadow(0 5px 5px rgba(0,0,0,0.15));
+}
+
+.planet-message {
+    max-width: 340px;
+}
+
+.planet-message h3 {
+    color: #082c02;
+    font-size: 22px;
+}
+
+.planet-message p {
+    color: #0b2903;
+    line-height: 1.7;
+}
+
+.planet-progress {
+    background: rgba(255,255,255,0.75);
+    border-radius: 16px;
+    padding: 18px;
+}
+
+.planet-progress-text {
+    display: flex;
+    justify-content: space-between;
+    color: #052f03;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+.planet-progress-bar {
+    height: 13px;
+    background: #dceedd;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#planetProgressFill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #80c878, #26834b);
+    border-radius: 20px;
+    transition: width 1s ease;
+}
+
+#planetLevel {
+    color: #56805c;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+@keyframes planetFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes planetOrbit {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@media(max-width: 600px) {
+    .planet-section {
+        padding: 18px;
+    }
+
+    .planet-visual {
+        gap: 20px;
+    }
+
+    .planet-message {
+        text-align: center;
+    }
+}
+
+/* FLOATING NATURE DECORATIONS */
+
+.planet-visual {
+    position: relative;
+}
+
+.floating-leaf {
+    position: absolute;
+    font-size: 27px;
+    pointer-events: none;
+    animation: leafFloat 4s ease-in-out infinite;
+}
+
+.leaf-one {
+    left: 15%;
+    top: 15%;
+}
+
+.leaf-two {
+    right: 17%;
+    top: 20%;
+    animation-delay: 1s;
+}
+
+.leaf-three {
+    right: 25%;
+    bottom: 15%;
+    animation-delay: 2s;
+}
+
+@keyframes leafFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-16px) rotate(15deg);
+    }
+}
+
+/* SAGE GREEN & CREAM THEME */
+
+body {
+    background: #EAF2E7;
+    color: #294C36;
+}
+
+.dashboard-card,
+.stat-card,
+.activity-card {
+    background: #F8FAF3;
+    border: 1px solid #DCE8D6;
+    border-radius: 16px;
+}
+
+.sidebar {
+    background: #294C36;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: #6B9273;
+}
+
+button {
+    background: #6B9273;
+    color: white;
+}
+
+button:hover {
+    background: #294C36;
+}
+/* SAGE GREEN DASHBOARD CARDS */
+
+.stat-card {
+    background: linear-gradient(135deg, #F8FAF3, #E1ECD9);
+    border: 1px solid #C5D8BE;
+    box-shadow: 0 4px 12px rgba(41, 76, 54, 0.08);
+}
+
+.dashboard-card h2,
+.stat-card h3 {
+    color: #294C36;
+}
+
+.stat-card .stat-number {
+    color: #6B9273;
+    font-weight: 700;
+}
+
+input,
+select,
+textarea {
+    background: #F8FAF3;
+    border: 1px solid #C5D8BE;
+    color: #294C36;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #6B9273;
+}
+
+.activity-card {
+    box-shadow: 0 3px 10px rgb(23, 70, 16);
+}
+/* COLOURED DASHBOARD SECTIONS */
+
+/* Activity History */
+#history {
+    background: linear-gradient(135deg, #F3F7EC, #E2EDD9);
+    border-left: 5px solid #163b0f;
+    border-radius: 16px;
+    padding: 22px;
+}
+
+/* Activity History individual items */
+#activityList .activity-card {
+    background: #c9fcc6;
+    border-left: 4px solid #14280a;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 12px;
+}
+
+/* Add Activity section */
+#addActivity {
+    background: linear-gradient(135deg, #c9e4ca, #aedb9d);
+    border-left: 5px solid #216e13;
+    border-radius: 16px;
+    padding: 22px;
+}
+
+/* Weekly Progress */
+.weekly-section {
+    background: linear-gradient(135deg, #caf1c7, #DCE9D5);
+    border-left: 5px solid #1f6318;
+    border-radius: 16px;
+}
+
+/* My Green Planet */
+.planet-section {
+    background: linear-gradient(135deg, #c5eebc, #DDEBD5);
+    border-left: 5px solid #0e5a13;
+    border-radius: 16px;
+}
+
+/* Dashboard headings */
+.dashboard-card h2 {
+    color: #0b9e41;
+}
+
+/* Form buttons */
+#activityForm button {
+    background: #0f5413;
+    color: rgb(253, 253, 253);
+    border-radius: 10px;
+}
+
+#activityForm button:hover {
+    background: #38b565;
+}
+
+/* Activity category labels */
+#activityList .category {
+    background: #168212;
+    color: #315a40;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+/* DARK GREEN SIDEBAR */
+
+.sidebar {
+    background: #143c0a !important;
+    color: #FFFFFF;
+}
+
+.sidebar a {
+    color: #E8F0E9;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: #6f9b64;
+    color: #FFFFFF;
+}
+
+.sidebar .menu-title {
+    color: #A9C5AE;
+}
+
+.sidebar-logo {
+    color: #FFFFFF;
+}
+/* ACTIVITY HISTORY - DARK MODE */
+
+body.dark-mode #history {
+    background: #183B2D !important;
+    border: 1px solid #315C45;
+    border-left: 5px solid #75a98200;
+    color: #F1F5EF;
+}
+
+body.dark-mode #history h2 {
+    color: #FFFFFF;
+}
+
+body.dark-mode #activityList .activity-card {
+    background: #24513C !important;
+    border: 1px solid #3B6B50;
+    color: #FFFFFF;
+}
+
+body.dark-mode #activityList .activity-card * {
+    color: #F1F5EF;
+}
+/* MY GREEN PLANET - DARK MODE */
+
+body.dark-mode .planet-section {
+    background: #183B2D !important;
+    border: 1px solid #315C45;
+    color: #F1F5EF;
+}
+
+body.dark-mode .planet-section h2,
+body.dark-mode .planet-section h3,
+body.dark-mode .planet-section p,
+body.dark-mode .planet-section span,
+body.dark-mode .planet-section strong {
+    color: #F1F5EF;
+}
+
+body.dark-mode .planet-badge {
+    background: #315C45;
+    color: #FFFFFF;
+}
+
+body.dark-mode .planet-message {
+    color: #FFFFFF;
+}
+
+body.dark-mode #planetLevel {
+    color: #C5DCC8;
+}
+
+body.dark-mode .planet-progress-bar {
+    background: #315C45;
+}
+
+body.dark-mode #planetProgressFill {
+    background: #91B58C;
+}
+/* ADD ACTIVITY FORM - DARK MODE */
+body.dark-mode #addActivity {
+    background-color: #183B2D !important;
+    border: 1px solid #315C45;
+    color: #1b3111 !important;
+}
+
+/* Form heading and labels */
+body.dark-mode #addActivity h2,
+body.dark-mode #addActivity label {
+    color: #0e220b !important;
+}
+
+/* Input boxes and dropdown */
+body.dark-mode #addActivity input,
+body.dark-mode #addActivity select,
+body.dark-mode #addActivity textarea {
+    background-color: #11290d !important;
+    color: #ffffff !important;
+    border: 1px solid #ffffff !important;
+}
+
+/* Placeholder text */
+body.dark-mode #addActivity input::placeholder {
+    color: #fafafa !important;
+}
+
+/* Submit button */
+body.dark-mode #addActivity button {
+    background-color: #1c6e2e !important;
+    color: #FFFFFF !important;
+}
+/* TOTAL POINTS BOX - DARK MODE */
+body.dark-mode #totalPoints {
+    color: #0a2107 !important;
+}
+
+body.dark-mode .stat-card {
+    background-color: #183B2D !important;
+    border: 1px solid #315C45;
+    color: #0d1908 !important;
+}
+
+body.dark-mode .stat-card h2,
+body.dark-mode .stat-card h3,
+body.dark-mode .stat-card p,
+body.dark-mode .stat-card span {
+    color: #14230c !important;
+}

@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco-Friendly Lifestyle Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <header class="top-header">
+        
+<aside class="sidebar">
+    <div class="sidebar-logo">🌿 EcoTrack</div>
+    <button id="themeToggle" class="theme-toggle">
+    🌙 Dark Mode
+</button>
+    <p class="menu-title">MAIN MENU</p>
+
+    <a href="#home">🏠 Dashboard</a>
+    <a href="#addActivity">➕ Add Activity</a>
+    <a href="#history">📋 Activity History</a>
+    
+    <div class="sidebar-bottom">
+        <p>🌱 Make Every Action Count!</p>
+    </div>
+</aside>
+
+    </header>
+
+    <div class="welcome-section" id="home">
+        <h1>Welcome to Your Green Dashboard 🌱</h1>
+        <p>Track your activities. Earn points. Make a greener future.</p>
+    </div>
+
+    <main class="dashboard">
+        
+<section class="dashboard-card planet-section" id="myPlanet">
+    <div class="planet-heading">
+        <div>
+            <p class="planet-label">YOUR ECO JOURNEY</p>
+            <h2>🌍 My Green Planet</h2>
+            <p>Small actions today, a greener planet tomorrow.</p>
+        </div>
+        <span class="planet-badge">🌱 Growing</span>
+    </div>
+
+    <div class="planet-visual">
+        <span class="floating-leaf leaf-one">🍃</span>
+<span class="floating-leaf leaf-two">🌿</span>
+<span class="floating-leaf leaf-three">✨</span>
+        <div class="planet-orbit">
+            <div class="planet">
+                <span class="planet-emoji" id="planetEmoji">🌱</span>
+            </div>
+        </div>
+        <div class="planet-message">
+            <h3>Your planet is in your hands!</h3>
+            <p>Complete eco-friendly activities to grow your green impact.</p>
+        </div>
+    </div>
+
+    <div class="planet-progress">
+        <div class="planet-progress-text">
+            <span>Planet Growth</span>
+            <strong id="planetProgressText">0%</strong>
+        </div>
+        <div class="planet-progress-bar">
+            <div id="planetProgressFill"></div>
+        </div>
+        <p id="planetLevel">🌱 Seedling stage — keep growing!</p>
+    </div>
+</section>
+
+        <section class="stat-card">
+            <h3>🏆 Total Points</h3>
+            <h2 id="totalPoints">0</h2>
+        </section>
+
+        <section class="stat-card">
+            <h3>🌱 Activities Completed</h3>
+            <h2 id="activityCount">0</h2>
+        </section>
+
+        <section class="dashboard-card" id="addActivity">
+            <h2>➕ Add New Activity</h2>
+
+            <form id="activityForm">
+                <label>Activity Name</label>
+                <input type="text" id="title"
+                    placeholder="Enter activity name" required>
+
+                <label>Category</label>
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option value="Transport">Transport</option>
+                    <option value="Energy">Energy</option>
+                    <option value="Water">Water</option>
+                    <option value="Waste">Waste</option>
+                    <option value="Food">Food</option>
+                </select>
+
+                <label>Points</label>
+                <input type="number" id="points"
+                    placeholder="Enter points" required min="0">
+
+                <button type="submit">Add Activity</button>
+            </form>
+        </section>
+
+        <section class="dashboard-card">
+            <h2>📊 Activity Statistics</h2>
+            <canvas id="categoryChart"></canvas>
+        </section>
+
+<section class="dashboard-card weekly-section">
+    <h2>📈 Weekly Progress</h2>
+    <p class="weekly-subtitle">
+        Your eco-friendly activities over the last 7 days
+    </p>
+
+    <div class="weekly-chart-container">
+        <canvas id="weeklyChart"></canvas>
+    </div>
+
+    <div class="weekly-summary">
+        <h3>This Week</h3>
+        <p>Activities completed: <span id="weeklyTotal">0</span></p>
+    </div>
+</section>
+        <section class="dashboard-card" id="history">
+            <h2>📋 Activity History</h2>
+            <div id="activityList"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>🌿 EcoTrack | Make Every Action Count!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
